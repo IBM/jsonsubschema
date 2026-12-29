@@ -262,7 +262,7 @@ class TestObjectSubtype(unittest.TestCase):
                 "email": {"type": "string", "format": "email"},
             },
             "patternProperties": {
-                "^b(\w)+b$": {"type": "integer", "minimum": 10}
+                "^b(\\w)+b$": {"type": "integer", "minimum": 10}
             }
         }
         with self.subTest():
