@@ -30,7 +30,7 @@ which received a [Distinguished Artifact Award](https://conf.researchr.org/detai
 
 ### Requirements ###
 
-* Python 3.8 or higher
+* Python 3.10 or higher
 * Other python dependencies will be installed during the installation process
 
 You can either install jsonsubschema from PyPI or from the source code on GitHub.
